@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>T3Code Themes</title>
+    <meta name="description" content="Try on open-source themes for T3 Code, then copy the one you like. An unofficial community catalog." />
+    <meta property="og:title" content="T3Code Themes" />
+    <meta property="og:description" content="Try on open-source themes for T3 Code, then copy the one you like. An unofficial community catalog." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // Paint the last theme worn before anything loads, so the page never flashes.
+      try {
+        const saved = JSON.parse(localStorage.getItem("wear") || "null");
+        if (saved) for (const [name, value] of Object.entries(saved.colors)) document.documentElement.style.setProperty(name, value);
+        document.documentElement.style.colorScheme = saved ? saved.mode : "light dark";
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

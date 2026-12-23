@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "id": "one-dark",
+  "name": "One Dark",
+  "appearance": "dark",
+  "canvas": "#282c34",
+  "accent": "#61afef",
+  "colors": {
+    "canvas": "#282c34",
+    "accent": "#61afef"
+  }
+}

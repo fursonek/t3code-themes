@@ -1,0 +1,5 @@
+{
+  "$comment": "Repositories or slugs to leave out, for example when an author asks. Use lower case.",
+  "repos": ["sunkenintime/t3-themes", "pingdotgg/t3code"],
+  "slugs": []
+}

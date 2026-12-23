@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.webp binary
+public/themes/** linguist-vendored
+public/licenses/** linguist-vendored
+src/engine/t3code/** linguist-vendored

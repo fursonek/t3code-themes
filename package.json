@@ -1,0 +1,39 @@
+{
+  "name": "t3code-themes",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Unofficial catalog of open-source themes for T3 Code",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "collect": "node scripts/collect.ts",
+    "shots": "node scripts/shots.ts",
+    "test": "node --test scripts/*.test.ts",
+    "build": "tsc --noEmit && vite build && node scripts/prerender.ts",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/mona-sans": "^5.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/culori": "^4.0.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "culori": "^4.0.2",
+    "lucide-static": "^1.96.0",
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}
