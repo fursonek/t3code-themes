@@ -1,8 +1,8 @@
-https://github.com/therainisme/warmrain
+https://github.com/lucasbsartor/themes
 
 MIT License
 
-Copyright (c) 2026 therainisme
+Copyright (c) 2026 Lucas de Bona Sartor
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
