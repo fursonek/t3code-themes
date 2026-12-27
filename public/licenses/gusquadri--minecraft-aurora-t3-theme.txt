@@ -1,8 +1,9 @@
-https://github.com/ShadowGrey000/T3-Code-system24-Theme
+https://github.com/gusquadri/minecraft-aurora-t3-theme
 
 MIT License
 
-Copyright (c) 2026 ShadowGrey000
+Copyright (c) 2026 Haaris-7 (Cloudbreaker)
+Copyright (c) 2026 gusquadri (Minecraft Aurora)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

@@ -1,8 +1,8 @@
-https://github.com/victorcode1/obsidian-orbit
+https://github.com/JustMeArt/t3-themes
 
 MIT License
 
-Copyright (c) 2026 Victor Flores
+Copyright (c) 2026 JustMeArt
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
