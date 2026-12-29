@@ -1,4 +1,4 @@
-https://github.com/amrbashir/t3code-winui-theme
+https://github.com/amrbashir/t3code-native-theme
 
 MIT License
 
