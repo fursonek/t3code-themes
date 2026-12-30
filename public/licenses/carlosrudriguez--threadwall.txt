@@ -1,8 +1,8 @@
-https://github.com/PeytonWDYM/t3code-space-night
+https://github.com/carlosrudriguez/threadwall
 
 MIT License
 
-Copyright (c) 2026 PeytonWDYM
+Copyright (c) 2026 Carlos Rodríguez
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
