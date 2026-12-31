@@ -1,8 +1,8 @@
-https://github.com/DavidHiFi/MochaGlass-T3Code
+https://github.com/linyushuo0818/paper-and-ink-workspace
 
 MIT License
 
-Copyright (c) 2026 DavidHiFi
+Copyright (c) 2026 Chris Lin
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

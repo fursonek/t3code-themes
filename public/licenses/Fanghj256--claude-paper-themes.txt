@@ -1,8 +1,9 @@
-https://github.com/Kamo2323/t3-christmas
+https://github.com/Fanghj256/claude-paper-themes
 
 MIT License
 
-Copyright (c) 2026 Maximilian (Kamo2323)
+Copyright (c) 2026 GongXLiang (Original Claude Paper Theme)
+Copyright (c) 2026 Fanghj256 (Tern port)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
