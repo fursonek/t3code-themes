@@ -1,8 +1,8 @@
-https://github.com/hafiezul/facelift
+https://github.com/zexorion/waterline
 
 MIT License
 
-Copyright (c) 2026 hafiezul
+Copyright (c) 2026 zexorion
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

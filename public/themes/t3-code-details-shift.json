@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "id": "t3-code-details-shift",
+  "name": "T3 Code · 详情展开时居中",
+  "appearance": "light",
+  "colors": {
+    "codeForeground": "#18181b",
+    "messageForeground": "#18181b",
+    "messageSurface": "#ebebed",
+    "sidebarForeground": "#18181b",
+    "terminalForeground": "#18181b",
+    "text": "#18181b",
+    "toolbarControlForeground": "#18181b",
+    "toolbarForeground": "#18181b"
+  },
+  "variants": {
+    "dark": {
+      "iconMuted": "#a3a3a3",
+      "messageSurface": "#1e1e1e",
+      "mutedForeground": "#a3a3a3",
+      "placeholder": "#a3a3a3",
+      "secondaryLabel": "#a3a3a3"
+    }
+  },
+  "css": "/* >>> t3code-details-shift:start >>> */\n[data-chat-canvas]:has(> aside[data-thread-details-panel=\"inline\"] > [data-thread-details-card]):not(:has(> div > [data-preview-mini-player])) {\n  --t3-details-end: max(\n    var(--chat-lane-inset-end, 0px),\n    calc(var(--thread-details-panel-width, 17.5rem) + 44px - 3rem)\n  );\n}\n\n[data-chat-canvas]:has(> aside[data-thread-details-panel=\"inline\"] > [data-thread-details-card]):not(:has(> div > [data-preview-mini-player]))\n  > :is([data-workspace-area=\"conversation\"], [data-workspace-area=\"composer\"], .chat-banner-lane) {\n  --chat-lane-inset-end: var(--t3-details-end);\n}\n\n.messages-timeline-scroll > :not([data-timeline-minimap-portal]) {\n  --t3-details-end: initial;\n}\n/* <<< t3code-details-shift:end <<< */\n"
+}
